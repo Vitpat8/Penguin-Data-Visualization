@@ -15,7 +15,10 @@ Drag-Selecting again in the opposing graph will cause only data points in BOTH
 Clicking on a specific data point will enlarge it and fill the text information
 on the side with information specific to the relevant penguin.
 
-
+Penguin Species are color-coded as follows:
+Gentoo: Green
+Chinstrap: Blue
+Adelie: Purple
 
 ## Included files
 
