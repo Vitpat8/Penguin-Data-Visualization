@@ -1,7 +1,7 @@
 A06 -- Linked Views, Brushing
 ------------
 
-Author: Adam Tilkens [EMAIL](mailto:adamtilkens@arizona.edu)  
+Author: Adam Tilkens [EMAIL](mailto:adam.tilkens@gmail.com)  
 Date: October 20th, 2024
 
 
